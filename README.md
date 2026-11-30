@@ -7,4 +7,4 @@ My name is **Anis**, been coding since 2018. Im currently a university law stude
 
 <br>
 <br>
-<center> [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green) </center>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green)
