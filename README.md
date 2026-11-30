@@ -5,4 +5,4 @@ My name is **Anis**, been coding since 2018. Im currently a university law stude
 # My skills
 [![My Skills](https://skillicons.dev/icons?i=linux,git,html,arch,css,godot,mint,netlify,replit,unity,vscode,gamemakerstudio)](https://skillicons.dev)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=ob-cell&include_all_commits=true&theme=shadow_green)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=kintuxo&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=nord)](https://github-stats-extended.vercel.app/api?username=kintuxo&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=nord)
